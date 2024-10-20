@@ -1,0 +1,3 @@
+Welcome to the My-own-html-css-designs wiki!
+
+So for starting, I started this repo as a basic foundation for me to understand better ways for me to store reusable design code and potentially upgradable ones as well. That was when I realised, I could actually just store my designs in a GitHub Repo just as easily as that. Well ofc most other repos have already stuff like this but I just wanted to do it in my own way.
